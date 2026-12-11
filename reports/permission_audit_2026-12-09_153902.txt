@@ -1,8 +1,0 @@
-Permission Audit - Wed Dec  9 03:39:02 PM WAT 2026
-[FAIL] /srv/company/shared_storage is missing
-[FAIL] /srv/company/sl_assurance is missing
-[FAIL] /srv/company/sl_tax is missing
-[FAIL] /srv/company/sl_consulting is missing
-[FAIL] /srv/company/sl_strategy_transactions is missing
-
-Summary: PASS=0 WARN=0 FAIL=5

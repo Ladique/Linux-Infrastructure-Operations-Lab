@@ -1,0 +1,4 @@
+=== IT Operations Provisioning Report (Fri Dec 11 09:09:54 AM WAT 2026) ===
+New Users Created : 95
+Existing Verified : 0
+Inactive Skipped  : 19
