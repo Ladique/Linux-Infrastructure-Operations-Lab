@@ -1,0 +1,5 @@
+[2026-12-09 15:39:49] Starting retention cleanup (DRY_RUN=0, logs=14d, reports=30d, backups=14d)
+[2026-12-09 15:39:49] [DONE] /home/developer/company_onboarding-server_manager/logs (pattern='*.log', older than 14d): 0 file(s) processed
+[2026-12-09 15:39:49] [DONE] /home/developer/company_onboarding-server_manager/reports (pattern='*.txt', older than 30d): 0 file(s) processed
+[2026-12-09 15:39:49] [DONE] /home/developer/company_onboarding-server_manager/backups (pattern='*.tar.gz', older than 14d): 0 file(s) processed
+[2026-12-09 15:39:49] Retention cleanup completed

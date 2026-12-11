@@ -1,0 +1,115 @@
+username,full_name,email,service_line,sub_service_line,status
+henry,Henry Mark,henry@company.ng.com,Assurance,Audit,Active
+john,John Kennedy,john@company.ng.com,Tax,Business Tax,Active
+nifemi,Nifemi Bala,nifemi@company.ng.com,Consulting,Business Consulting,Inactive
+demilade,Demilade Sanni,demilade@company.ng.com,Strategy & Transactions,Infrastructure Advisory,Active
+azizat,Azizat Bartholomew,azizat@company.ng.com,Consulting,Risk Consulting,Active
+amina,Amina Toro,amina@company.ng.com,Tax,Indirect Tax,Inactive
+chukwudi,Chukwudi Nwosu,chukwudi@company.ng.com,Consulting,Business Consulting,Active
+halima,Halima Oyelaran,halima@company.ng.com,Assurance,Forensic & Integrity Services,Active
+chiamaka,Chiamaka Danjuma,chiamaka@company.ng.com,Tax,Indirect Tax,Active
+oluwaseun,Oluwaseun Orji,oluwaseun@company.ng.com,Tax,Global Compliance & Reporting,Active
+toyin,Toyin Okafor,toyin@company.ng.com,Tax,Global Compliance & Reporting,Active
+titilayo,Titilayo Oni,titilayo@company.ng.com,Consulting,Business Consulting,Inactive
+folake,Folake Audu,folake@company.ng.com,Consulting,Technology Consulting,Active
+hauwa,Hauwa Obasanjo,hauwa@company.ng.com,Assurance,Financial Accounting Advisory,Inactive
+rahmat,Rahmat Ezeani,rahmat@company.ng.com,Tax,Business Tax,Inactive
+maduka,Maduka Nnaji,maduka@company.ng.com,Assurance,Audit,Active
+morenike,Morenike Aliyu,morenike@company.ng.com,Strategy & Transactions,Valuation & Modeling,Active
+onyeka,Onyeka Usman,onyeka@company.ng.com,Consulting,Technology Consulting,Active
+yetunde,Yetunde Fashola,yetunde@company.ng.com,Tax,Indirect Tax,Active
+asmau,Asmau Orji,asmau@company.ng.com,Tax,International Tax,Active
+musa,Musa Hassan,musa@company.ng.com,Assurance,Financial Accounting Advisory,Active
+kelechi,Kelechi Oni,kelechi@company.ng.com,Consulting,Business Consulting,Active
+samira,Samira Obasanjo,samira@company.ng.com,Tax,International Tax,Inactive
+ramatu,Ramatu Nwankwo,ramatu@company.ng.com,Consulting,Technology Consulting,Active
+kenechukwu,Kenechukwu Ezeani,kenechukwu@company.ng.com,Tax,Indirect Tax,Active
+yakubu,Yakubu Ogunleye,yakubu@company.ng.com,Assurance,Audit,Active
+chigozie,Chigozie Mohammed,chigozie@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+maimuna,Maimuna Buhari,maimuna@company.ng.com,Consulting,Technology Consulting,Active
+zainab,Zainab Ibrahim,zainab@company.ng.com,Consulting,Technology Consulting,Active
+rahmat.bamidele,Rahmat Bamidele,rahmat.bamidele@company.ng.com,Tax,Global Compliance & Reporting,Inactive
+chinelo,Chinelo Shittu,chinelo@company.ng.com,Tax,Business Tax,Active
+jide,Jide Shittu,jide@company.ng.com,Tax,Indirect Tax,Active
+kemi,Kemi Oyelaran,kemi@company.ng.com,Assurance,Forensic & Integrity Services,Active
+tunde,Tunde Ibrahim,tunde@company.ng.com,Consulting,Risk Consulting,Active
+ogechi,Ogechi Afolabi,ogechi@company.ng.com,Assurance,Forensic & Integrity Services,Active
+abubakar,Abubakar Nwankwo,abubakar@company.ng.com,Tax,Indirect Tax,Active
+auwal,Auwal Fashola,auwal@company.ng.com,Consulting,Technology Consulting,Active
+chigozie.oni,Chigozie Oni,chigozie.oni@company.ng.com,Tax,International Tax,Active
+hafsat,Hafsat Zaki,hafsat@company.ng.com,Strategy & Transactions,Infrastructure Advisory,Active
+kelechi.ibe,Kelechi Ibe,kelechi.ibe@company.ng.com,Assurance,Forensic & Integrity Services,Active
+seyi,Seyi Okafor,seyi@company.ng.com,Assurance,Forensic & Integrity Services,Active
+maduka.mohammed,Maduka Mohammed,maduka.mohammed@company.ng.com,Assurance,Financial Accounting Advisory,Inactive
+aliyu,Aliyu Aliyu,aliyu@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+teniola,Teniola Igwe,teniola@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+folake.bamidele,Folake Bamidele,folake.bamidele@company.ng.com,Consulting,Risk Consulting,Active
+temitope,Temitope Okeke,temitope@company.ng.com,Assurance,Financial Accounting Advisory,Active
+damilola,Damilola Igwe,damilola@company.ng.com,Tax,Indirect Tax,Active
+aisha,Aisha Kalu,aisha@company.ng.com,Tax,International Tax,Active
+obinna,Obinna Zaki,obinna@company.ng.com,Assurance,Audit,Active
+lotanna,Lotanna Adeyemi,lotanna@company.ng.com,Assurance,Audit,Active
+olamide,Olamide Ogundipe,olamide@company.ng.com,Tax,Global Compliance & Reporting,Active
+bello,Bello Dikko,bello@company.ng.com,Assurance,Financial Accounting Advisory,Active
+lawal,Lawal Lawal,lawal@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+rahmat.oni,Rahmat Oni,rahmat.oni@company.ng.com,Assurance,Forensic & Integrity Services,Active
+funmilayo,Funmilayo Aneke,funmilayo@company.ng.com,Assurance,Audit,Active
+sanusi,Sanusi Buhari,sanusi@company.ng.com,Tax,Business Tax,Active
+sadiya,Sadiya Yakubu,sadiya@company.ng.com,Assurance,Forensic & Integrity Services,Inactive
+aliyu.isa,Aliyu Isa,aliyu.isa@company.ng.com,Assurance,Forensic & Integrity Services,Active
+babatunde,Babatunde Afolabi,babatunde@company.ng.com,Strategy & Transactions,Valuation & Modeling,Active
+chibuzo,Chibuzo Aneke,chibuzo@company.ng.com,Tax,International Tax,Active
+jide.obasanjo,Jide Obasanjo,jide.obasanjo@company.ng.com,Consulting,Business Consulting,Inactive
+ifeanyi,Ifeanyi Okonkwo,ifeanyi@company.ng.com,Tax,International Tax,Inactive
+bilkisu,Bilkisu Mohammed,bilkisu@company.ng.com,Tax,International Tax,Active
+gbolahan,Gbolahan Oyelaran,gbolahan@company.ng.com,Consulting,Technology Consulting,Active
+chika,Chika Adeyemi,chika@company.ng.com,Consulting,Technology Consulting,Inactive
+nnamdi,Nnamdi Olatunji,nnamdi@company.ng.com,Assurance,Audit,Active
+titilayo.madu,Titilayo Madu,titilayo.madu@company.ng.com,Consulting,Technology Consulting,Active
+chinyere,Chinyere Usman,chinyere@company.ng.com,Consulting,Technology Consulting,Active
+temitope.danjuma,Temitope Danjuma,temitope.danjuma@company.ng.com,Strategy & Transactions,Valuation & Modeling,Inactive
+shade,Shade Nwachukwu,shade@company.ng.com,Consulting,Business Consulting,Active
+ezinne,Ezinne Kalu,ezinne@company.ng.com,Assurance,Audit,Inactive
+suleiman,Suleiman Oyelaran,suleiman@company.ng.com,Assurance,Financial Accounting Advisory,Active
+chidinma,Chidinma Bamidele,chidinma@company.ng.com,Tax,Business Tax,Active
+babatunde.audu,Babatunde Audu,babatunde.audu@company.ng.com,Tax,Indirect Tax,Active
+onyeka.orji,Onyeka Orji,onyeka.orji@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+aliyu.musa,Aliyu Musa,aliyu.musa@company.ng.com,Tax,Global Compliance & Reporting,Inactive
+shade.offor,Shade Offor,shade.offor@company.ng.com,Tax,International Tax,Active
+damilola.dikko,Damilola Dikko,damilola.dikko@company.ng.com,Assurance,Financial Accounting Advisory,Active
+amarachi,Amarachi Olawale,amarachi@company.ng.com,Consulting,Business Consulting,Active
+nneka,Nneka Isa,nneka@company.ng.com,Consulting,Risk Consulting,Active
+toyin.olawale,Toyin Olawale,toyin.olawale@company.ng.com,Strategy & Transactions,Valuation & Modeling,Active
+maryam,Maryam Olatunji,maryam@company.ng.com,Tax,International Tax,Inactive
+oluchi,Oluchi Olawale,oluchi@company.ng.com,Consulting,Risk Consulting,Active
+korede,Korede Ibrahim,korede@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+oluchi.okafor,Oluchi Okafor,oluchi.okafor@company.ng.com,Tax,International Tax,Active
+nonso,Nonso Aneke,nonso@company.ng.com,Assurance,Forensic & Integrity Services,Active
+munachimso,Munachimso Adekunle,munachimso@company.ng.com,Strategy & Transactions,Valuation & Modeling,Active
+rahmat.jibril,Rahmat Jibril,rahmat.jibril@company.ng.com,Tax,Indirect Tax,Active
+morenike.onyekwere,Morenike Onyekwere,morenike.onyekwere@company.ng.com,Consulting,Risk Consulting,Active
+chinedu,Chinedu Shehu,chinedu@company.ng.com,Consulting,Business Consulting,Active
+lekan,Lekan Gambo,lekan@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+korede.ugwu,Korede Ugwu,korede.ugwu@company.ng.com,Tax,Business Tax,Active
+shade.danjuma,Shade Danjuma,shade.danjuma@company.ng.com,Tax,International Tax,Active
+wale,Wale Akintola,wale@company.ng.com,Assurance,Audit,Active
+teniola.okonkwo,Teniola Okonkwo,teniola.okonkwo@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+nneka.agu,Nneka Agu,nneka.agu@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+adebayo,Adebayo Ojo,adebayo@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+ekene,Ekene Gambo,ekene@company.ng.com,Assurance,Forensic & Integrity Services,Active
+ebere,Ebere Obasanjo,ebere@company.ng.com,Tax,Global Compliance & Reporting,Active
+ramatu.aneke,Ramatu Aneke,ramatu.aneke@company.ng.com,Strategy & Transactions,Lead Advisory,Active
+auwal.anosike,Auwal Anosike,auwal.anosike@company.ng.com,Tax,Global Compliance & Reporting,Active
+safiya,Safiya Aliyu,safiya@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+obinna.lawal,Obinna Lawal,obinna.lawal@company.ng.com,Tax,International Tax,Active
+lotanna.afolabi,Lotanna Afolabi,lotanna.afolabi@company.ng.com,Tax,Indirect Tax,Active
+kelechi.soyinka,Kelechi Soyinka,kelechi.soyinka@company.ng.com,Strategy & Transactions,Valuation & Modeling,Active
+lanre,Lanre Eze,lanre@company.ng.com,Tax,Global Compliance & Reporting,Active
+fatima,Fatima Dikko,fatima@company.ng.com,Strategy & Transactions,Infrastructure Advisory,Active
+jide.agu,Jide Agu,jide.agu@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+asmau.bamidele,Asmau Bamidele,asmau.bamidele@company.ng.com,Strategy & Transactions,Infrastructure Advisory,Active
+abiola,Abiola Fashola,abiola@company.ng.com,Strategy & Transactions,Transaction Diligence,Active
+dare,Dare Nwosu,dare@company.ng.com,Strategy & Transactions,Infrastructure Advisory,Inactive
+simisola,Simisola Suleiman,simisola@company.ng.com,Strategy & Transactions,Transaction Diligence,Inactive
+morenike.gbadamosi,Morenike Gbadamosi,morenike.gbadamosi@company.ng.com,Tax,Global Compliance & Reporting,Active
+farida,Farida Garba,farida@company.ng.com,Assurance,Financial Accounting Advisory,Inactive

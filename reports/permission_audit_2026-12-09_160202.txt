@@ -1,0 +1,18 @@
+Permission Audit - Wed Dec  9 04:02:02 PM WAT 2026
+[PASS] /srv/company/shared_storage owner is root
+[PASS] /srv/company/shared_storage group is root
+[PASS] /srv/company/shared_storage mode is 2770
+[PASS] /srv/company/sl_assurance owner is root
+[PASS] /srv/company/sl_assurance group is sl_assurance
+[PASS] /srv/company/sl_assurance mode is 2770
+[PASS] /srv/company/sl_tax owner is root
+[PASS] /srv/company/sl_tax group is sl_tax
+[PASS] /srv/company/sl_tax mode is 2770
+[PASS] /srv/company/sl_consulting owner is root
+[PASS] /srv/company/sl_consulting group is sl_consulting
+[PASS] /srv/company/sl_consulting mode is 2770
+[PASS] /srv/company/sl_strategy_transactions owner is root
+[PASS] /srv/company/sl_strategy_transactions group is sl_strategy_transactions
+[PASS] /srv/company/sl_strategy_transactions mode is 2770
+
+Summary: PASS=15 WARN=0 FAIL=0

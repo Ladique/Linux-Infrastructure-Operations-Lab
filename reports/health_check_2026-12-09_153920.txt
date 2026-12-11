@@ -1,0 +1,38 @@
+==========================================
+Server Health Report - Wed Dec  9 03:39:20 PM WAT 2026
+Host: latunde-virtual-machine
+==========================================
+
+--- Uptime & Load ---
+up 1 hour, 7 minutes
+Load average (1m / 5m / 15m): 1.16 / 1.29 / 1.10
+
+--- Memory ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.1Gi       921Mi        32Mi       1.7Gi       2.3Gi
+Swap:          3.1Gi          0B       3.1Gi
+Memory usage: 30%
+[OK] Memory usage normal
+
+--- Disk Usage & Mounts ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        29G   21G  6.5G  77% /
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+/dev/sr0        157M  157M     0 100% /media/developer/CDROM
+/dev/sr1        4.5G  4.5G     0 100% /media/developer/Ubuntu 22.04.5 LTS amd64
+[CRIT] /media/developer/CDROM at 100% (limit: 90%)
+[CRIT] /media/developer/Ubuntu at 100% (limit: 90%)
+
+--- Zombie Processes ---
+Zombie count: 0
+
+--- Services ---
+[WARN] nginx is not active
+[INFO] ssh service not installed on this host
+
+--- Logged-In Users ---
+developer tty2         2026-12-09 14:32 (tty2)
+
+==========================================
+Overall Status: CRIT
+==========================================
