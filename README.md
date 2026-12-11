@@ -111,7 +111,7 @@ chmod +x /home/developer/company_onboarding-server_manager/scripts/*.sh
 ![Permission Audit Report](docs/screenshots/permission_audit.png)
 
 ### 3. User Provisioning & Service-Line Storage (`ls -ld /srv/company/*`)
-![Service-Line Storage Permissions](docs/screenshots/storage_permissions.png)
+![Service-Line Storage Permissions](docs/screenshots/provisioning_storage.png)
 
 ## Scheduling (`cron`)
 
